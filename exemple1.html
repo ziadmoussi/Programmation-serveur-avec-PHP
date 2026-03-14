@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Activité 7</title>
+</head>
+<body>
+    <h2>Formulaire</h2>
+    <form action="formulaire7.php" method="POST">
+
+        <select name="civilite">
+            <option value="Mme">Mme</option>
+            <option value="Mr">Mr</option>
+            <option value="Mlle">Mlle</option>
+        </select>
+
+        <label>Nom :</label>
+        <input type="text" name="nom" placeholder="Entrez votre nom"><br><br>
+
+        <label>Prénom :</label>
+        <input type="text" name="prenom"><br><br>
+
+        <label>Sexe :</label>
+        <input type="radio" name="sexe" value="Masculin" checked> Masculin
+        <input type="radio" name="sexe" value="Féminin"> Féminin<br><br>
+
+        <label>Age : <span id="ageValue">50</span></label>
+        <input type="range" name="age" min="1" max="100" value="50"
+               oninput="document.getElementById('ageValue').innerText = this.value"><br><br>
+
+        <input type="submit" value="OK">
+    </form>
+</body>
+</html>
